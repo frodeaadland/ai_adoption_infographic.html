@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="no">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI-Revolusjonen: En Analyse av Adopsjon og Fremtid</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 300px;
+            max-height: 400px;
+        }
+        @media (min-width: 768px) {
+            .chart-container {
+                height: 350px;
+            }
+        }
+        .timeline-item {
+            position: relative;
+            padding-bottom: 2rem;
+            padding-left: 2.5rem;
+            border-left: 2px solid #0A9396;
+        }
+        .timeline-item:last-child {
+            border-left: 2px solid transparent;
+        }
+        .timeline-marker {
+            position: absolute;
+            left: -0.7rem;
+            top: 0;
+            width: 1.25rem;
+            height: 1.25rem;
+            border-radius: 50%;
+            border: 2px solid #005F73;
+            background-color: #94D2BD;
+        }
+    </style>
+</head>
+<body class="bg-[#001219] text-slate-200">
+
+    <div class="container mx-auto p-4 md:p-8">
+        <header class="text-center mb-12">
+            <h1 class="text-4xl md:text-5xl font-bold text-[#94D2BD] mb-2">AI-Revolusjonen</h1>
+            <p class="text-lg md:text-xl text-slate-300 max-w-3xl mx-auto">En analyse av adopsjon, opinion og den teknologiske fremtiden</p>
+        </header>
+
+        <main class="space-y-12">
+            
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+                <div class="bg-[#003d46] p-6 rounded-lg shadow-lg">
+                    <h2 class="text-2xl font-bold text-[#94D2BD] mb-4">Nåværende Status: Rask Adopsjon Møter Sunn Skepsis</h2>
+                    <p class="text-slate-300 leading-relaxed">
+                        Kunstig intelligens er ikke lenger en fremtidsvisjon; den er en integrert del av hverdagen og næringslivet. Adopsjonen har vært eksplosiv, spesielt i kreative og teknologidrevne yrker. Samtidig som verktøyene blir kraftigere og mer tilgjengelige, vokser en sunn og nødvendig skepsis i befolkningen. Debatten om autentisitet, etikk og jobbsikkerhet preger den offentlige samtalen, og skaper en dynamisk spenning mellom innovasjon og samfunnsansvar.
+                    </p>
+                </div>
+                <div class="bg-[#003d46] p-6 rounded-lg shadow-lg flex flex-col items-center justify-center">
+                    <h3 class="text-xl font-semibold text-center text-[#E9D8A6] mb-4">AI-Bruk Blant Kreative Yrker</h3>
+                     <div class="chart-container h-64 md:h-72">
+                        <canvas id="adoptionRateChart"></canvas>
+                    </div>
+                    <p class="text-center text-slate-400 mt-4">En overveldende andel av fagfolk i kreative bransjer har allerede tatt i bruk AI-verktøy i sitt arbeid, noe som indikerer en fundamental endring i kreative prosesser.</p>
+                </div>
+            </section>
+
+            <section class="bg-[#003d46] p-6 rounded-lg shadow-lg">
+                <h2 class="text-3xl font-bold text-center text-[#94D2BD] mb-8">Adopsjonsfasene: Fra Eksperiment til Standard</h2>
+                <p class="text-center max-w-3xl mx-auto text-slate-300 mb-10">Teknologiske skift følger ofte et forutsigbart mønster. For AI ser vi en akselerert reise gjennom flere faser, fra den første nysgjerrigheten og tidlige feil, til en moden og regulert integrasjon i samfunnet. Hver fase preges av unike holdninger, utfordringer og muligheter.</p>
+                <div class="max-w-4xl mx-auto">
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <h3 class="text-xl font-semibold text-[#EE9B00]">Fase 1: Eksperimentering & Skepsis (2023 - 2025)</h3>
+                        <p class="text-slate-300 mt-2">Kjennetegnes av bred lek og utforskning. Offentligheten fokuserer på åpenbare feil ("seks fingre") og diskuterer autentisitet. Tidlige brukere i sektorer som markedsføring møter motstand fra de som foretrekker "den gamle måten". Regulering er minimal og fragmentert.</p>
+                        <p class="mt-2 text-sm text-[#94D2BD]">"Man ser jo enkelt hva som er laget av AI."</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <h3 class="text-xl font-semibold text-[#CA6702]">Fase 2: Integrering & Standardisering (2026 - 2028)</h3>
+                        <p class="text-slate-300 mt-2">AI blir et standardverktøy i mange yrker. Kvaliteten øker, og det blir vanskeligere å skille AI-generert innhold fra menneskelig. Fokuset i debatten flytter seg fra tekniske feil til etikk, personvern og bias. Første generasjons lovgivning, som EUs AI Act, trer i kraft og stiller krav til transparens.</p>
+                         <p class="mt-2 text-sm text-[#94D2BD]">"Hvordan kan vi sikre at dette brukes ansvarlig?"</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <h3 class="text-xl font-semibold text-[#BB3E03]">Fase 3: Modning & Aksept (2029 - 2032)</h3>
+                        <p class="text-slate-300 mt-2">Bred aksept og tillit til AI for spesifikke oppgaver. Teknologien blir en usynlig del av mange tjenester. Arbeidsmarkedet har endret seg markant, med nye roller sentrert rundt AI-samarbeid og -styring. AI-generert kunst og musikk er etablerte sjangre. Reguleringene blir mer sofistikerte.</p>
+                         <p class="mt-2 text-sm text-[#94D2BD]">"Selvfølgelig bruker vi AI til den delen av jobben."</p>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-marker"></div>
+                        <h3 class="text-xl font-semibold text-[#AE2012]">Fase 4: Ubikvitet & Transformasjon (2033+)</h3>
+                        <p class="text-slate-300 mt-2">AI er en fundamental, usynlig infrastruktur, på linje med internett. Samfunnsdebatten handler om avanserte etiske spørsmål knyttet til autonomi og AIs rolle i samfunnet. Økonomien og arbeidslivet er fundamentalt transformert. Globale rammeverk for AI-styring er på plass.</p>
+                        <p class="mt-2 text-sm text-[#94D2BD]">"Husker du da vi måtte gjøre dette manuelt?"</p>
+                    </div>
+                </div>
+            </section>
+            
+            <section class="grid grid-cols-1 md:grid-cols-2 gap-8">
+                <div class="bg-[#003d46] p-6 rounded-lg shadow-lg">
+                    <h2 class="text-2xl font-bold text-[#94D2BD] mb-4">Utfordringen: Et Tillitsgap</h2>
+                    <p class="text-slate-300 mb-4">Til tross for den raske implementeringen i næringslivet, er det et betydelig gap mellom bedrifters entusiasme og forbrukernes tillit. Bekymringer knyttet til personvern, feilinformasjon og mangel på transparens er de største barrierene for full aksept. Å bygge tillit blir den viktigste oppgaven for bedrifter som tar i bruk AI.</p>
+                    <div class="chart-container">
+                        <canvas id="trustGapChart"></canvas>
+                    </div>
+                </div>
+                <div class="bg-[#003d46] p-6 rounded-lg shadow-lg">
+                    <h2 class="text-2xl font-bold text-[#94D2BD] mb-4">Gartner Hype Cycle: Realismens Inntog</h2>
+                    <p class="text-slate-300 mb-4">Generativ AI følger en klassisk teknologikurve. Etter en periode med ekstreme forventninger ("Peak of Inflated Expectations"), har teknologien nå entret "Trough of Disillusionment". Her innser bedrifter og brukere begrensningene og utfordringene. Det er i denne fasen at reell, bærekraftig verdi skapes, når man finner praktiske og effektive bruksområder.</p>
+                    <div class="relative w-full h-64 mt-8 flex items-end justify-center">
+                        <div class="absolute bottom-0 w-full h-32 bg-gradient-to-t from-[#005F73] to-transparent"></div>
+                        <div class="relative z-10 text-center">
+                            <div class="w-4 h-4 bg-[#EE9B00] rounded-full shadow-lg mx-auto"></div>
+                            <p class="font-semibold text-[#E9D8A6] mt-2">Generativ AI (2025)</p>
+                            <p class="text-sm text-slate-400">"Skuffelsens dal"</p>
+                        </div>
+                    </div>
+                    <p class="text-center text-slate-400 mt-2">Denne fasen markerer overgangen fra "hype" til reell verdiskaping.</p>
+                </div>
+            </section>
+
+            <section class="bg-[#003d46] p-6 rounded-lg shadow-lg md:col-span-2">
+                <h2 class="text-3xl font-bold text-center text-[#94D2BD] mb-4">Påvirkning på Arbeidsmarkedet: Disrupsjon og Skapelse</h2>
+                <p class="text-center max-w-3xl mx-auto text-slate-300 mb-8">Frykten for jobbtap er en av de mest sentrale bekymringene knyttet til AI. Analyser, som fra World Economic Forum, viser et komplekst bilde: Mange rutinepregede oppgaver vil automatiseres, noe som fører til at millioner av jobber forsvinner. Samtidig vil teknologien skape nesten like mange nye roller innen AI-spesialisering, dataanalyse, og nye kreative felt. Nettoeffekten er en transformasjon heller enn en ren reduksjon, men det krever betydelig omstilling og kompetanseheving i arbeidsstyrken.</p>
+                 <div class="chart-container h-80 md:h-96">
+                    <canvas id="jobMarketChart"></canvas>
+                </div>
+            </section>
+            
+            <section class="bg-[#003d46] p-6 rounded-lg shadow-lg md:col-span-2">
+                <h2 class="text-3xl font-bold text-center text-[#94D2BD] mb-6">✨ Interaktiv AI-Analyse med Gemini API</h2>
+                <p class="text-center max-w-3xl mx-auto text-slate-300 mb-8">Utforsk AI-tematikken dypere ved å bruke en innebygd AI-modell til å analysere nyheter og forutsi jobbpåvirkning.</p>
+
+                <div class="mb-8 p-4 bg-[#005F73] rounded-lg">
+                    <h3 class="text-xl font-semibold text-[#E9D8A6] mb-3">1. AI Sentiment Analysator</h3>
+                    <p class="text-slate-200 mb-4">Lim inn en overskrift eller kort tekst om AI for å vurdere den offentlige holdningen (sentiment). Bruker Google Search for å sikre oppdatert kontekst.</p>
+                    <textarea id="sentimentInput" class="w-full p-3 mb-3 rounded-lg bg-[#003d46] text-white border border-[#0A9396] focus:ring-[#94D2BD] focus:border-[#94D2BD]" rows="2" placeholder="Skriv inn en AI-relatert overskrift her, f.eks: 'AI skaper bekymring i markedsføringsbransjen'."></textarea>
+                    <button onclick="analyzeSentiment()" class="w-full bg-[#CA6702] hover:bg-[#EE9B00] text-[#001219] font-bold py-2 px-4 rounded-lg transition duration-300">
+                        ✨ Analyser Sentiment
+                    </button>
+                    <div id="sentimentResult" class="mt-4 text-sm p-3 bg-[#003d46] rounded-lg hidden"></div>
+                </div>
+
+                <div class="p-4 bg-[#005F73] rounded-lg">
+                    <h3 class="text-xl font-semibold text-[#E9D8A6] mb-3">2. Jobbtransformasjon Prediktor</h3>
+                    <p class="text-slate-200 mb-4">Angi en yrkestittel for å få en strukturert analyse av AI's potensielle påvirkning på rollen.</p>
+                    <input type="text" id="jobTitleInput" class="w-full p-3 mb-3 rounded-lg bg-[#003d46] text-white border border-[#0A9396] focus:ring-[#94D2BD] focus:border-[#94D2BD]" placeholder="F.eks. 'Markedsføringskoordinator' eller 'Regnskapsfører'">
+                    <button onclick="predictJobImpact()" class="w-full bg-[#CA6702] hover:bg-[#EE9B00] text-[#001219] font-bold py-2 px-4 rounded-lg transition duration-300">
+                        ✨ Forutsi Påvirkning
+                    </button>
+                    <div id="jobResult" class="mt-4 text-sm p-3 bg-[#003d46] rounded-lg hidden"></div>
+                </div>
+
+                <div id="loadingIndicator" class="mt-6 text-center text-[#94D2BD] hidden">
+                    <div class="animate-spin inline-block w-6 h-6 border-4 border-t-4 border-[#94D2BD] border-t-transparent rounded-full"></div>
+                    <p class="mt-2">AI-modellen tenker... vennligst vent.</p>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script>
+        const palette = {
+            darkBlue: '#005F73',
+            teal: '#0A9396',
+            lightGreen: '#94D2BD',
+            sand: '#E9D8A6',
+            orange: '#EE9B00',
+            darkOrange: '#CA6702',
+            rust: '#BB3E03',
+            red: '#AE2012',
+            darkRed: '#9B2226'
+        };
+
+        const tooltipTitleCallback = function(tooltipItems) {
+            const item = tooltipItems[0];
+            let label = item.chart.data.labels[item.dataIndex];
+            if (Array.isArray(label)) {
+                return label.join(' ');
+            } else {
+                return label;
+            }
+        };
+        
+        const processLabels = (labels) => {
+            return labels.map(label => {
+                if (typeof label === 'string' && label.length > 16) {
+                    const words = label.split(' ');
+                    const lines = [];
+                    let currentLine = '';
+                    words.forEach(word => {
+                        if ((currentLine + word).length > 16) {
+                            lines.push(currentLine.trim());
+                            currentLine = word + ' ';
+                        } else {
+                            currentLine += word + ' ';
+                        }
+                    });
+                    lines.push(currentLine.trim());
+                    return lines;
+                }
+                return label;
+            });
+        };
+
+        const ctxAdoption = document.getElementById('adoptionRateChart').getContext('2d');
+        new Chart(ctxAdoption, {
+            type: 'doughnut',
+            data: {
+                labels: ['Bruker AI', 'Bruker ikke AI'],
+                datasets: [{
+                    data: [87, 13],
+                    backgroundColor: [palette.teal, palette.darkBlue],
+                    borderColor: '#003d46',
+                    borderWidth: 4
+                }]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            color: '#e2e8f0'
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                },
+                cutout: '70%'
+            }
+        });
+
+        const ctxTrust = document.getElementById('trustGapChart').getContext('2d');
+        new Chart(ctxTrust, {
+            type: 'bar',
+            data: {
+                labels: processLabels(['Lite til ingen tillit til bedrifter', 'Bekymret for personvern ved AI-bruk']),
+                datasets: [{
+                    label: 'Andel forbrukere (%)',
+                    data: [57, 76],
+                    backgroundColor: [palette.darkOrange, palette.red],
+                    borderRadius: 4
+                }]
+            },
+            options: {
+                indexAxis: 'y',
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                    x: {
+                        beginAtZero: true,
+                        max: 100,
+                        grid: { color: 'rgba(148, 210, 189, 0.2)' },
+                        ticks: { color: '#e2e8f0' }
+                    },
+                    y: {
+                        grid: { display: false },
+                        ticks: { color: '#e2e8f0', font: { size: 12 } }
+                    }
+                },
+                plugins: {
+                    legend: { display: false },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+
+        const ctxJobMarket = document.getElementById('jobMarketChart').getContext('2d');
+        new Chart(ctxJobMarket, {
+            type: 'bar',
+            data: {
+                labels: ['Jobbendringer frem mot 2027 (WEF Estimat)'],
+                datasets: [
+                    {
+                        label: 'Tapte Stillinger (millioner)',
+                        data: [83],
+                        backgroundColor: palette.red,
+                        borderRadius: 4
+                    },
+                    {
+                        label: 'Nye Stillinger (millioner)',
+                        data: [69],
+                        backgroundColor: palette.teal,
+                        borderRadius: 4
+                    }
+                ]
+            },
+            options: {
+                responsive: true,
+                maintainAspectRatio: false,
+                scales: {
+                     x: {
+                        grid: { display: false },
+                        ticks: { color: '#e2e8f0' }
+                    },
+                    y: {
+                        beginAtZero: true,
+                        grid: { color: 'rgba(148, 210, 189, 0.2)' },
+                        ticks: { color: '#e2e8f0' }
+                    }
+                },
+                plugins: {
+                    legend: {
+                        position: 'bottom',
+                        labels: {
+                            color: '#e2e8f0'
+                        }
+                    },
+                    tooltip: {
+                        callbacks: {
+                            title: tooltipTitleCallback
+                        }
+                    }
+                }
+            }
+        });
+        
+        const apiKey = ""; 
+        const GEMINI_FLASH_API = `https://generativelanguage.googleapis.com/v1beta/models/gemini-2.5-flash-preview-05-20:generateContent?key=${apiKey}`;
+
+        async function fetchWithExponentialBackoff(url, options, retries = 5, delay = 1000) {
+            for (let i = 0; i < retries; i++) {
+                try {
+                    const response = await fetch(url, options);
+                    if (response.status === 429 && i < retries - 1) {
+                        await new Promise(resolve => setTimeout(resolve, delay));
+                        delay *= 2; 
+                        continue; 
+                    }
+                    if (!response.ok) {
+                        throw new Error(`HTTP error! status: ${response.status}`);
+                    }
+                    return response;
+                } catch (error) {
+                    if (i === retries - 1) {
+                        throw error;
+                    }
+                    await new Promise(resolve => setTimeout(resolve, delay));
+                    delay *= 2; 
+                }
+            }
+        }
+
+        function showLoading(show) {
+            document.getElementById('loadingIndicator').classList.toggle('hidden', !show);
+        }
+        
+        async function analyzeSentiment() {
+            const inputElement = document.getElementById('sentimentInput');
+            const resultElement = document.getElementById('sentimentResult');
+            const query = inputElement.value.trim();
+
+            if (!query) {
+                resultElement.innerHTML = 'Vennligst skriv inn en tekst for analyse.';
+                resultElement.classList.remove('hidden');
+                resultElement.style.backgroundColor = palette.red;
+                return;
+            }
+
+            resultElement.classList.add('hidden');
+            resultElement.style.backgroundColor = palette.darkOrange;
+            showLoading(true);
+
+            const systemPrompt = "Du er en ekspert på medieanalyse. Analyser den gitte overskriften/teksten og returner et konsist, enkelt avsnitt på norsk. Vurder sentimentet (f.eks. Optimistisk, Skeptisk, Nøytralt, Bekymret) og forklar kort hvorfor dette sentimentet er tydelig i teksten. Bruk et objektivt, profesjonelt språk.";
+            
+            const payload = {
+                contents: [{ parts: [{ text: `Analyser følgende AI-relaterte tekst: "${query}"` }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+                tools: [{ "google_search": {} }]
+            };
+
+            try {
+                const response = await fetchWithExponentialBackoff(GEMINI_FLASH_API, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                const result = await response.json();
+                const text = result.candidates?.[0]?.content?.parts?.[0]?.text || 'Klarte ikke å generere analyse.';
+                
+                resultElement.innerHTML = `<span class="font-bold text-[#94D2BD]">Analyse:</span> ${text}`;
+                resultElement.classList.remove('hidden');
+
+            } catch (error) {
+                console.error("Gemini API Error:", error);
+                resultElement.innerHTML = 'Feil: Klarte ikke å kommunisere med AI-modellen. Prøv igjen senere.';
+                resultElement.classList.remove('hidden');
+            } finally {
+                showLoading(false);
+            }
+        }
+
+        async function predictJobImpact() {
+            const jobTitleInput = document.getElementById('jobTitleInput');
+            const jobResult = document.getElementById('jobResult');
+            const jobTitle = jobTitleInput.value.trim();
+
+            if (!jobTitle) {
+                jobResult.innerHTML = 'Vennligst skriv inn en yrkestittel for analyse.';
+                jobResult.classList.remove('hidden');
+                jobResult.style.backgroundColor = palette.red;
+                return;
+            }
+
+            jobResult.classList.add('hidden');
+            jobResult.style.backgroundColor = palette.darkOrange;
+            showLoading(true);
+
+            const systemPrompt = "Du er en fremtidsanalytiker som spesialiserer seg på AI's innvirkning på arbeidsmarkedet. Generer en analyse av en gitt yrkestittel i JSON-format. Bruk norsk språk i beskrivelsene.";
+            
+            const payload = {
+                contents: [{ parts: [{ text: `Analyser den potensielle AI-påvirkningen på yrket: ${jobTitle}` }] }],
+                systemInstruction: { parts: [{ text: systemPrompt }] },
+                generationConfig: {
+                    responseMimeType: "application/json",
+                    responseSchema: {
+                        type: "OBJECT",
+                        properties: {
+                            "tittel": { "type": "STRING", "description": "Yrkestittel" },
+                            "risikoScore": { "type": "INTEGER", "description": "Automationsrisiko (1-100)" },
+                            "hovedInnvirkning": { "type": "STRING", "description": "Kort oppsummering av den største AI-innvirkningen" },
+                            "automatiseringseksempler": {
+                                "type": "ARRAY",
+                                "items": { "type": "STRING" }
+                            },
+                            "nyeFerdigheter": {
+                                "type": "ARRAY",
+                                "items": { "type": "STRING" }
+                            }
+                        },
+                        "propertyOrdering": ["tittel", "risikoScore", "hovedInnvirkning", "automatiseringseksempler", "nyeFerdigheter"]
+                    }
+                }
+            };
+
+            try {
+                const response = await fetchWithExponentialBackoff(GEMINI_FLASH_API, {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify(payload)
+                });
+
+                const result = await response.json();
+                const jsonText = result.candidates?.[0]?.content?.parts?.[0]?.text;
+
+                if (!jsonText) throw new Error("Mottok ingen strukturert respons.");
+                
+                const data = JSON.parse(jsonText);
+                
+                let htmlOutput = `
+                    <div class="text-[#E9D8A6] font-bold mb-2">${data.tittel} - Risiko: ${data.risikoScore}/100</div>
+                    <p class="mb-2"><span class="font-bold text-[#94D2BD]">Hovedinnvirkning:</span> ${data.hovedInnvirkning}</p>
+                    <p class="font-bold text-[#94D2BD] mt-3">Eksempler på automatisering:</p>
+                    <ul class="list-disc list-inside ml-2 text-slate-300">
+                        ${data.automatiseringseksempler.map(item => `<li>${item}</li>`).join('')}
+                    </ul>
+                    <p class="font-bold text-[#94D2BD] mt-3">Viktige nye ferdigheter:</p>
+                    <ul class="list-disc list-inside ml-2 text-slate-300">
+                        ${data.nyeFerdigheter.map(item => `<li>${item}</li>`).join('')}
+                    </ul>
+                `;
+                
+                jobResult.innerHTML = htmlOutput;
+                jobResult.classList.remove('hidden');
+
+            } catch (error) {
+                console.error("Gemini API Error:", error);
+                jobResult.innerHTML = `Feil: Klarte ikke å parse AI-responsen. Prøv igjen med enklere tittel. (${error.message})`;
+                jobResult.classList.remove('hidden');
+            } finally {
+                showLoading(false);
+            }
+        }
+    </script>
+
+</body>
+</html>
